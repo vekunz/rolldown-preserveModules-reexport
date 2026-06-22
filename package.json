@@ -1,0 +1,12 @@
+{
+  "name": "repro-rolldown-9122",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c"
+  },
+  "devDependencies": {
+    "rolldown": "^1.0.0"
+  }
+}
